@@ -1,4 +1,4 @@
-// productionData.js
+
 import photo1 from './assets/avto-him.png'
 import photo2 from './assets/avto-him1.png'
 import photo3 from './assets/dezinfect1.png'
